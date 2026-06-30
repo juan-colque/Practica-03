@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Logic Gates Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            LOGIC GATES UNIVERSE
+        </div>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#intro">Introduction</a></li>
+            <li><a href="#gates">Logic Gates</a></li>
+            <li><a href="#simulator">Simulator</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+<h1>LOGIC GATES UNIVERSE</h1>
+
+<p>
+
+    Discover how modern computers, smartphones,
+    robots and intelligent systems are built
+    using logic gates.
+
+</p>
+
+<a href="#intro" class="btn">
+    Start Exploration
+</a>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section id="intro">
+
+        <h2>What Are Logic Gates?</h2>
+
+        <p>
+<p>
+
+Logic gates are electronic circuits that operate using Boolean logic and binary values.
+They are the fundamental building blocks of every digital device in existence.
+
+From simple calculators to powerful supercomputers, logic gates make it possible
+to process information, perform calculations, store data and make decisions.
+
+Understanding logic gates is the first step toward understanding computer engineering,
+electronics and modern digital technology.
+
+</p>
+
+        </p>
+
+    </section>
+
+    <!-- LOGIC GATES -->
+
+    <section id="gates">
+
+        <h2>Logic Gates</h2>
+
+        <!-- AND -->
+<div class="gate">
+
+    <h3>AND Gate</h3>
+
+    <p>
+
+        The AND gate is one of the most important logic gates in digital electronics.
+        It performs a logical multiplication operation between two binary inputs.
+        The output will only be 1 when all inputs are equal to 1.
+
+    </p>
+
+    <p>
+
+        If one or more inputs are 0, the output automatically becomes 0.
+        Because of this behavior, the AND gate is commonly used in security systems,
+        industrial automation, and decision-making circuits.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = A · B
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+
+    </table>
+
+    <p>
+
+        <strong>Real-Life Example:</strong>
+
+        Imagine a high-security vault protected by two keys.
+        The vault only opens when both keys are inserted at the same time.
+        If only one key is present, the door remains locked.
+
+    </p>
+
+</div>
+
+        <!-- NOT -->
+<div class="gate">
+
+    <h3>NOT Gate</h3>
+
+    <p>
+
+        The NOT gate is the simplest logic gate. It has only one input and
+        one output.
+
+    </p>
+
+    <p>
+
+        Its function is to invert the input signal. If the input is 1,
+        the output becomes 0. If the input is 0, the output becomes 1.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = Ā
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+    </table>
+
+    <p>
+
+        <strong>Real-Life Example:</strong>
+
+        Automatic lights that turn on when darkness is detected.
+
+    </p>
+
+</div>
+
+        <!-- NAND -->
+<div class="gate">
+
+    <h3>NAND Gate</h3>
+
+    <p>
+
+        The NAND gate is the opposite of the AND gate. It only produces an
+        output of 0 when all inputs are 1.
+
+    </p>
+
+    <p>
+
+        In every other situation, the output remains 1.
+
+    </p>
+
+    <p>
+
+        A special feature of the NAND gate is that it is considered a
+        universal gate because all other logic gates can be built using only NAND gates.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = (A · B)'
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+    </table>
+
+</div>
+
+        <!-- NOR -->
+<div class="gate">
+
+    <h3>NOR Gate</h3>
+
+    <p>
+
+        The NOR gate is the opposite of the OR gate. It produces an output
+        of 1 only when all inputs are 0.
+
+    </p>
+
+    <p>
+
+        Like the NAND gate, NOR is also considered a universal gate.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = (A + B)'
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+    </table>
+
+</div>
+
+        <!-- XOR -->
+<div class="gate">
+
+    <h3>XOR Gate</h3>
+
+    <p>
+
+        The XOR gate outputs 1 only when the inputs are different.
+
+    </p>
+
+    <p>
+
+        If both inputs are equal, the output becomes 0.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = A ⊕ B
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+    </table>
+
+    <p>
+
+        <strong>Real-Life Example:</strong>
+
+        Staircase lighting systems controlled from two different switches.
+
+    </p>
+
+</div>
+        <!-- XNOR -->
+<div class="gate">
+
+    <h3>XNOR Gate</h3>
+
+    <p>
+
+        The XNOR gate is the opposite of the XOR gate.
+
+    </p>
+
+    <p>
+
+        It outputs 1 whenever the inputs are equal.
+
+    </p>
+
+    <p>
+
+        <strong>Boolean Expression:</strong> Y = (A ⊕ B)'
+
+    </p>
+
+    <table>
+
+        <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>Y</th>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>1</td>
+            <td>1</td>
+        </tr>
+
+    </table>
+
+    <p>
+
+        <strong>Real-Life Example:</strong>
+
+        Digital systems that compare two pieces of information and verify whether they are identical.
+
+    </p>
+
+</div>
+<!-- REAL WORLD APPLICATIONS -->
+
+<section id="applications">
+
+    <h2>Real World Applications</h2>
+
+    <div class="applications-container">
+
+        <div class="app-card">
+            <h3>💻 Computers</h3>
+            <p>
+                Every processor contains billions of logic gates working together
+                to perform calculations and execute instructions.
+            </p>
+        </div>
+
+        <div class="app-card">
+            <h3>📱 Smartphones</h3>
+            <p>
+                Logic gates allow smartphones to process information, display images,
+                run applications and communicate with networks.
+            </p>
+        </div>
+
+        <div class="app-card">
+            <h3>🚦 Traffic Lights</h3>
+            <p>
+                Traffic control systems use logic gates to determine when lights
+                should change between red, yellow and green.
+            </p>
+        </div>
+
+        <div class="app-card">
+            <h3>🤖 Robotics</h3>
+            <p>
+                Robots use logic gates to make decisions based on sensor inputs.
+            </p>
+        </div>
+
+        <div class="app-card">
+            <h3>🔒 Security Systems</h3>
+            <p>
+                Electronic locks and alarm systems use combinations of logic gates
+                to verify conditions before granting access.
+            </p>
+        </div>
+
+        <div class="app-card">
+            <h3>🧠 Artificial Intelligence</h3>
+            <p>
+                Modern AI hardware relies on digital circuits built from logic gates
+                to perform complex computations.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- SIMULATOR -->
+
+    <section id="simulator">
+
+        <h2>Interactive Simulator</h2>
+
+        <div class="simulator-box">
+
+            <select id="gateSelect">
+
+                <option value="AND">AND</option>
+                <option value="OR">OR</option>
+                <option value="NOT">NOT</option>
+                <option value="NAND">NAND</option>
+                <option value="NOR">NOR</option>
+                <option value="XOR">XOR</option>
+                <option value="XNOR">XNOR</option>
+
+            </select>
+
+            <button id="inputA">A = 0</button>
+
+            <button id="inputB">B = 0</button>
+
+            <h3 id="output">
+                OUTPUT = 0
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+<section id="quiz">
+
+    <h2>Knowledge Challenge</h2>
+
+    <div class="quiz-box">
+
+        <p>
+            Which gate outputs 1 only when both inputs are 1?
+        </p>
+
+        <button class="answer">OR</button>
+        <button class="answer">XOR</button>
+        <button class="answer correct">AND</button>
+        <button class="answer">NOR</button>
+
+        <hr>
+
+        <p>
+            Which gate inverts the input signal?
+        </p>
+
+        <button class="answer">AND</button>
+        <button class="answer">OR</button>
+        <button class="answer correct">NOT</button>
+        <button class="answer">XOR</button>
+
+        <hr>
+
+        <p>
+            Which gate outputs 1 when the inputs are different?
+        </p>
+
+        <button class="answer">XNOR</button>
+        <button class="answer correct">XOR</button>
+        <button class="answer">AND</button>
+        <button class="answer">NOR</button>
+
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Logic Gates Universe</h3>
+
+        <p>
+            Digital Electronics Project
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
